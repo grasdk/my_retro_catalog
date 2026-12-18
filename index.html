@@ -35,7 +35,9 @@
       const nav = document.getElementById('nav-float');
       if (nav) {
         nav.addEventListener('click', (e) => {
-          if (e.target.closest('a') === null) {
+          if (e.target.closest('a')) {
+            nav.classList.remove('open');
+          } else {
             nav.classList.toggle('open');
           }
         });
@@ -5398,55 +5400,6 @@
                   <td style="color: #0ff;">70$</td>
                   <td style="color: #0ff;">50$</td>
                   <td style="color: #ff0; font-weight: bold;">10$</td>
-                </tr>
-                                        
-                                
-                                  
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        
-                                                                                                                                                                                                                                                                                                                                                                                          
-                                                                                                                                                                                                        
-                                  
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                      
-                                                                                                                                                                                                                                                                                                                                                                                          
-                                                                          
-                                  
-                                                                                                                                                                                                                                                                                                                                                                                                                                
-                                                                                                                                                                                                                                                                                                                                                                                          
-                                                                          
-                                  
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
-                                                                                                                                                                                                                                                                                                                                                                                          
-                                                                          
-                                  
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
-                                                                                                                                                                                                                                                                                                                                                                                          
-                                                                                                                                                                                                                                                                                                                                      
-                                  
-                                                                                                                                                                                                                                                                                                                                                                                                                                
-                                                                                                                                                                                                                                                                                                                                                                                          
-                                                                                                                                                                                                        
-                                  
-                                                                                                                                                                                                                                                                                                              
-                                                                                                                                                                                                                                                                                                                                                                                          
-                                                                          
-                                  
-                                                                                                                                                                                                                                                                                                              
-                                                                                                                                                                                                                                                                                                                                                                                          
-                                                                          
-                
-                <tr data-comp-id="gfx_geforce_7300se_hp" data-comp-type="Graphics">
-                  <td style="font-family: 'Orbitron', monospace; font-size: 0.9rem;">
-                                          <span class="unassigned">&nbsp;</span>
-                                      </td>
-
-                  <td style="text-transform: uppercase; font-weight: bold; color: #0f0;">Graphics</td>
-                  <td>7300SE 5188-7100</td>
-                  <td style="opacity: 0.95;">NVIDIA GeForce 7300 SE (HP 5188-7100) PCIe</td>
-                  <td>2006</td>
-
-                  <td style="color: #0ff;">25$</td>
-                  <td style="color: #0ff;">45$</td>
-                  <td style="color: #ff0; font-weight: bold;">8$</td>
                 </tr>
                                         
                                 
